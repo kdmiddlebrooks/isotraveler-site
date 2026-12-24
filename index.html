@@ -1,18 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Isotraveler</title>
   <style>
-    :root {
-      --bg: #140E24;
-      --surface: #1A1D2E;
-      --text: #E8E8F0;
-      --cyan: #74CEE2;
-      --orange: #FF5500;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
@@ -20,9 +12,8 @@
     }
 
     body {
-      background-color: var(--bg);
-      background-image: radial-gradient(circle at top, #1f1638 0%, var(--bg) 65%);
-      color: var(--text);
+      background-color: #140E24;
+      color: #F0F0F5;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       min-height: 100vh;
       display: flex;
@@ -30,33 +21,28 @@
       align-items: center;
       justify-content: center;
       padding: 2rem 1.25rem;
+      text-align: center;
     }
 
     .container {
       width: 100%;
       max-width: 420px;
-      text-align: center;
-    }
-
-    /* Optional: uncomment <img> below and add your logo file */
-    .logo {
-      width: 84px;
-      height: auto;
-      margin-bottom: 1.25rem;
     }
 
     h1 {
-      font-size: 1.75rem;
-      letter-spacing: 0.25em;
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--cyan);
+      color: #74CEE2;
       margin-bottom: 0.5rem;
     }
 
     .tagline {
-      font-size: 0.9rem;
-      color: #a6a3b8;
+      font-size: 0.95rem;
+      color: #B8B2CC;
       letter-spacing: 0.08em;
+      text-transform: uppercase;
       margin-bottom: 2.25rem;
     }
 
@@ -66,53 +52,64 @@
       gap: 0.9rem;
     }
 
-    .link-btn {
+    a.link-btn {
       display: block;
+      width: 100%;
       padding: 0.95rem 1.25rem;
-      background-color: var(--surface);
-      color: var(--text);
+      border-radius: 6px;
+      border: 1px solid #74CEE2;
+      background-color: rgba(116, 206, 226, 0.08);
+      color: #74CEE2;
       text-decoration: none;
-      font-size: 0.95rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      border: 1px solid rgba(116, 206, 226, 0.35);
-      border-radius: 4px;
-      transition: all 0.2s ease;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
     }
 
-    .link-btn:hover,
-    .link-btn:focus-visible {
-      border-color: var(--orange);
-      color: var(--orange);
-      box-shadow: 0 0 14px rgba(255, 85, 0, 0.22);
+    a.link-btn:hover {
+      background-color: #FF5500;
+      border-color: #FF5500;
+      color: #140E24;
       transform: translateY(-1px);
-      outline: none;
     }
 
     footer {
-      margin-top: 2.5rem;
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      color: #6b6782;
-      text-transform: uppercase;
+      margin-top: 2.75rem;
+      font-size: 0.8rem;
+      color: #8E86A8;
+      letter-spacing: 0.03em;
+      line-height: 1.5;
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <!-- <img src="logo.png" alt="Isotraveler Logo" class="logo"> -->
     <h1>Isotraveler</h1>
-    <p class="tagline">Darkwave &middot; Synthwave</p>
+    <p class="tagline">Getaway EP — Out Now</p>
 
     <nav class="links" aria-label="Isotraveler Links">
-      <a class="link-btn" href="https://isotraveler.bandcamp.com/album/getaway" target="_blank" rel="noopener noreferrer">Bandcamp &mdash; Getaway EP</a>
-      <a class="link-btn" href="https://music.apple.com/artist/YOUR_ID" target="_blank" rel="noopener noreferrer">Apple Music</a>
-      <a class="link-btn" href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a class="link-btn" href="https://YOUR_BLOG.beehiiv.com" target="_blank" rel="noopener noreferrer">Blog / Dispatches</a>
+      <a class="link-btn" href="https://isotraveler.bandcamp.com/album/getaway" target="_blank" rel="noopener noreferrer">
+        Bandcamp
+      </a>
+      <a class="link-btn" href="https://music.apple.com/us/artist/isotraveler/6841469503" target="_blank" rel="noopener noreferrer">
+        Apple Music
+      </a>
+      <a class="link-btn" href="https://open.spotify.com/artist/2USbFw6u4NhTRA5A4uI4m8" target="_blank" rel="noopener noreferrer">
+        Spotify
+      </a>
+      <a class="link-btn" href="https://www.instagram.com/isotravelersound/" target="_blank" rel="noopener noreferrer">
+        Instagram (@isotravelersound)
+      </a>
+      <a class="link-btn" href="https://isotraveler.beehiiv.com" target="_blank" rel="noopener noreferrer">
+        Blog / Newsletter
+      </a>
     </nav>
 
-    <footer>&copy; 2026 Isotraveler</footer>
+    <footer>
+      Isotraveler is the solo electronic music project of Karl Middlebrooks.
+    </footer>
   </main>
 </body>
 </html>
